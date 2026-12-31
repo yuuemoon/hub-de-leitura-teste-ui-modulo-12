@@ -1,0 +1,16 @@
+{
+  "name": "hub-de-leitura-teste-ui-modulo-12",
+  "version": "1.0.0",
+  "description": "Exercício EBAC - Módulo 12: testes E2E de cadastro e login",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "test": "cypress run",
+    "test:open": "cypress open",
+    "test:chrome": "cypress run --browser chrome"
+  },
+  "devDependencies": {
+    "@faker-js/faker": "9.9.0",
+    "cypress": "14.5.3"
+  }
+}
